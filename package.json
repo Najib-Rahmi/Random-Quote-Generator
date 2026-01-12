@@ -1,7 +1,8 @@
 {
-  "name": "quote",
-  "private": true,
-  "version": "0.0.0",
+  "name": "random-quote-generator",
+  "version": "1.0.0",
+  "description": "A beautiful React application that displays random inspirational quotes with smooth animations and a modern UI built with Vite and Tailwind CSS",
+  "main": "src/main.jsx",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -9,6 +10,17 @@
     "lint": "eslint .",
     "preview": "vite preview"
   },
+  "keywords": [
+    "react",
+    "quotes",
+    "inspiration",
+    "motivation",
+    "random",
+    "generator",
+    "vite",
+    "tailwindcss",
+    "frontend"
+  ],
   "dependencies": {
     "@tailwindcss/vite": "^4.1.18",
     "react": "^19.2.0",
